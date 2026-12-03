@@ -1,0 +1,125 @@
+body {
+    font-family: 'Segoe UI',Arial, sans-serif;
+    background: #eaf0f6;
+    margin: 0;
+    padding: 20px;
+}
+ 
+/* --- En-tete --- */
+header  {  
+   background: linear-gradient(90deg,#1a5276, #2e86c1);
+   color: white;
+   text-align: center;
+   padding: 25px 15px; 
+   border-radius: 12px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px; 
+    letter-spacing: 1px;
+}
+
+/* --- Boites --- */
+section {
+    background: white;
+    padding: 22px; 
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #1a5276;
+    font-size: 20px;
+    margin: 0 0 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #eaf0f6;
+}
+ 
+/* --- Formulaire adherent --- */
+form label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 12px;
+    color: #1a5276;
+}
+
+form input,
+form select { 
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border-radius: 8px;
+    font-size: #fbfcfd;
+}
+
+form input:focus,
+form select:focus {
+    background: white;
+    outline: none;
+}
+
+/* --- Boutons --- */
+button {
+    border: none;
+    border-radius: 8px; 
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #2e86c1;
+}
+
+button:hover {
+    opacity: 0,9;
+}
+/* Boutons du tableau */
+td button {
+    padding: 6px 10px;
+    font-size: 16px;
+    margin: 2px;
+}
+
+td button:first-child {
+    background: #27ae60; /* modifier = vert */
+}
+
+td button:first-child {
+    background: #c0392b; /* supprimer = rouge */
+}
+
+/* --- tableau adherent --- */
+table {
+    width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+font-size: 15px;
+
+}
+ 
+th {
+    background: #1a5276;
+    color: white;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+td {
+    padding: 11px 8px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f0f7fb;
+}
+
+/* --- sur telephone --- */
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    header h1 { font-size: 20px; }
+    table { font-size: 13px; }
+    td button { display: block; width: 100%; margin-bottom: 4px; }
+}
